@@ -158,6 +158,7 @@ Tools that enhance the AI coding agent ecosystem.
 
 Frameworks, plugins, custom commands, and tools that extend Claude Code's capabilities.
 
+- [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) - Open source skill collection that plans coding work first and verifies it with tests and formal checks. `Open Source` `Free`
 - [Awesome Claude Code](https://github.com/jqueryscript/awesome-claude-code) - Curated list of tools, IDE integrations, frameworks, and resources for Claude Code.
 - [Awesome Claude Code Plugins](https://github.com/ccplugins/awesome-claude-code-plugins) - Curated list of slash commands, subagents, MCP servers, and hooks for Claude Code.
 - [Awesome Claude Code Toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) - Comprehensive toolkit collection with 135 agents, 35 skills, 42 commands, and 176+ plugins.
