@@ -138,6 +138,7 @@ AI coding platforms designed for team and organization-wide deployment.
 Frameworks for coordinating multiple AI agents working together on development tasks.
 
 - [Mux](https://github.com/coder/mux) - Open-source desktop app by Coder for running multiple coding agents in parallel with isolated workspaces.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Desktop AI workspace that coordinates Claude Code and Codex on scoped development tasks. `Open Source` `Freemium`
 
 ## General-Purpose AI Agents
 
