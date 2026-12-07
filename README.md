@@ -151,6 +151,8 @@ Versatile AI agents with strong software engineering capabilities among broader 
 
 Tools that enhance the AI coding agent ecosystem.
 
+- [Alook](https://github.com/alookai/alook) - Shared channels for people and locally running coding agents to coordinate work. `Open Source`
+
 - [CodeMaker AI](https://codemaker.ai/) - Automated code generation and documentation tool for IDEs, CLI, and CI/CD workflows.
 - [MCPJam](https://mcpjam.com/) - Testing and evaluation platform for debugging, inspecting, and running evals on MCP servers.
 
