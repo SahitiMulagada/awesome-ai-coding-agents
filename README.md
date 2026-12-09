@@ -138,6 +138,7 @@ AI coding platforms designed for team and organization-wide deployment.
 Frameworks for coordinating multiple AI agents working together on development tasks.
 
 - [Mux](https://github.com/coder/mux) - Open-source desktop app by Coder for running multiple coding agents in parallel with isolated workspaces.
+- [ProPR](https://github.com/integry/propr) - Runs coding agents in parallel in separate Docker containers and Git worktrees, turning labeled GitHub issues into reviewable pull requests.
 
 ## General-Purpose AI Agents
 
