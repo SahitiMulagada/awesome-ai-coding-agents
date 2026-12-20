@@ -146,6 +146,7 @@ Versatile AI agents with strong software engineering capabilities among broader 
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Self-improving AI agent by Nous Research with persistent memory and multi-platform gateway support.
 - [OpenClaw](https://github.com/nichochar/openclaw) - Open-source autonomous AI agent that runs locally and connects to Slack, Discord, Telegram, and WhatsApp.
 - [OpenHands](https://github.com/All-Hands-AI/OpenHands) - Open-source autonomous AI software engineer that modifies code, executes commands, and browses the web.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Developer Tooling
 
